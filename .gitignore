@@ -1,0 +1,15 @@
+# Godot
+.godot/
+/android/
+export_credentials.cfg
+
+# Build output
+/build/
+
+# Test output
+/tests/screenshots/
+
+# Signing keys and temp files
+*.keystore
+*.jks
+*.tmp

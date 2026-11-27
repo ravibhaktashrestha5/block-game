@@ -1,0 +1,6 @@
+# Normalize text files to LF so Godot files diff cleanly across platforms.
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.wav binary
+*.ogg binary
